@@ -5,7 +5,7 @@ inclua este arquivo com os valores reais em repositórios ou pacotes.
 """
 
 # Telegram — preencha localmente; este arquivo fica fora do ZIP distribuído.
-BOT_TOKEN = "9194492709:AAFTfzflItv4noVyyf5zK-rasiIcOxFRAog"
+BOT_TOKEN = "9194492709:AAFRwV1tMr3Oa4VlkEwKIQSJ4XLhfDG1Hfo"
 OWNER_ID = 8763650225
 GROUP_IDS = []
 
