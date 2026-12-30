@@ -10,7 +10,7 @@ os.makedirs(_DATA_DIR, exist_ok=True)
 
 
 class Config:
-    TOKEN = os.environ.get("CR_BOT_TOKEN", "9296776117:AAEoxBDHzgAISypG6i0LKX3ZRnPS09VaHIM")
+    TOKEN = os.environ.get("CR_BOT_TOKEN", "9296776117:AAH_Fu3K8Ogf52mNhhGt4AE-pPZnjD4tMCo")
     OWNER_ID = os.environ.get("CR_OWNER_ID", "8763650225")
     ADMIN_IDS = [int(x) for x in os.environ.get("CR_ADMIN_IDS", "8763650225").split(",") if x.strip()] or [int(OWNER_ID)]
     WATERMARK = "Feito por Sr. Hell"
